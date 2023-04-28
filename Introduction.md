@@ -1,9 +1,8 @@
-Debug Board
+# Debug Board
 
 This is a debug utility library which can speedup your development in Kotlin applications
 
-
-### TL;DR
+## TL;DR
 With this library you can do this things (for now)
 1. watch your variables / states during runtime
 2. watch your network requests
